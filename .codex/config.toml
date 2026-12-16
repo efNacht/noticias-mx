@@ -1,0 +1,3 @@
+# Гейт каталога Faberlic Мексика: открытый, без входа. Запасной источник данных о товарах.
+[mcp_servers.faberlic-mexico]
+url = "https://faberlic-mcp.vercel.app/mexico/mcp"

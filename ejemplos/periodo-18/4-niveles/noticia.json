@@ -1,0 +1,67 @@
+{
+ "clave": "niveles",
+ "titulo": "¡El 18º periodo llega con muchos regalos para ti! 🎁",
+ "categoria": "как у прошлой новости (сейчас «Все новости»)",
+ "publicacion": {
+  "акция (Мехико)": "2026-12-07 15:01 — 2026-12-27 14:59",
+  "даты в бэкофисе": "как у новости прошлого периода + 21 день"
+ },
+ "bloques": [
+  {
+   "n": 1,
+   "tipo": "imagen",
+   "archivo": "niveles.png",
+   "nota": "Главная картинка (левая колонка шапки): все подарки периода.",
+   "enlace": "",
+   "ancho": "100%"
+  },
+  {
+   "n": 2,
+   "tipo": "texto",
+   "archivo": "bloques/02-texto.html",
+   "nota": "Правая колонка шапки, под заголовком."
+  },
+  {
+   "n": 3,
+   "tipo": "texto",
+   "archivo": "bloques/03-texto.html",
+   "nota": "Строка уровня 1; название — ссылка на товар."
+  },
+  {
+   "n": 4,
+   "tipo": "imagen",
+   "archivo": "nivel-1.png",
+   "nota": "Карточка уровня 1.",
+   "enlace": "https://faberlic.com/mx/es/product/01020201-072288",
+   "ancho": "100%"
+  },
+  {
+   "n": 5,
+   "tipo": "texto",
+   "archivo": "bloques/05-texto.html",
+   "nota": "Строка уровня 2; название — ссылка на товар."
+  },
+  {
+   "n": 6,
+   "tipo": "imagen",
+   "archivo": "nivel-2.png",
+   "nota": "Карточка уровня 2.",
+   "enlace": "https://faberlic.com/mx/es/product/01080101-056367",
+   "ancho": "100%"
+  },
+  {
+   "n": 7,
+   "tipo": "texto",
+   "archivo": "bloques/07-texto.html",
+   "nota": "Строка уровня 3; название — ссылка на товар."
+  },
+  {
+   "n": 8,
+   "tipo": "imagen",
+   "archivo": "nivel-3.png",
+   "nota": "Карточка уровня 3.",
+   "enlace": "https://faberlic.com/mx/es/product/01080201-062388",
+   "ancho": "100%"
+  }
+ ]
+}

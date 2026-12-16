@@ -1,0 +1,49 @@
+{COLS 1}
+, 100%)">
+{COLS 2}
+, 50%)">
+[IMG https://images.faberlic.com/content-service-prod/0aA7d971654-d839-4b20-a881-bde050a8c3199zZ.jpg]
+# 
+        Esenciales de Lunes
+        {background-color: transparent; color: rgb(0, 0, 0);}¡Haz que tu día brille con nuestros fabulosos Esenciales de Lunes - seleccionados especialmente para ti! ✨
+{background-color: transparent; color: rgb(0, 0, 0);}💆‍♀️ **¡Todo lo que tu cabello necesita para lucir espectacular!**
+{background-color: transparent; color: rgb(0, 0, 0);}Descubre productos para el cuidado capilar que ayudan a limpiar, nutrir y fortalecer tu cabello. Desde champús para diferentes necesidades hasta mascarillas reparadoras, aceites nutritivos y tratamientos sin enjuague. ¡Dale a tu cabello el cuidado que se merece y disfruta de un aspecto saludable y lleno de vida! ✨
+        **Los Esenciales de Lunes son:**
+[IMG https://images.faberlic.com/content-service-prod/0aA340ba58a-8f31-442b-a7c9-9117f37d8a349zZ.png]
+{COLS 4}
+, 25%)">
+[IMG https://images.faberlic.com/content-service-prod/0aA933458f0-37db-407a-99e7-16be62fad1ff9zZ.jpg]
+        **[Champú antiedad con oxígeno Oxy Hair](https://faberlic.com/mx/es/product/01070303-059108)**
+**~~$520~~**{color: rgb(0, 0, 0);}~ **$295**
+[IMG https://images.faberlic.com/content-service-prod/0aA561267a0-35f0-4f59-82aa-327f675125d49zZ.jpg]
+        **[Champú "Crecimiento del cabello" Expert Hair](https://faberlic.com/mx/es/product/01070303-052513)**
+**~~$330~~**{color: rgb(0, 0, 0);}~ **$195**
+{COLS 4}
+, 25%)">
+[IMG https://images.faberlic.com/content-service-prod/0aA59a2b984-8156-425d-b77c-cc0129b7e96e9zZ.jpg]
+        **[Crema capilar en spray 17 en 1 Expert Hair](https://faberlic.com/mx/es/product/01070301-053435)**
+**~~$235~~**{color: rgb(0, 0, 0);}~ **$100**
+[IMG https://images.faberlic.com/content-service-prod/0aA7ec801c7-41af-4f2f-b135-14a5c7b0ee169zZ.jpg]
+        **[Champú concentrado “+200%” Expert Hair](https://faberlic.com/mx/es/product/01070302-044482)**
+**~~$350~~**{color: rgb(0, 0, 0);}~ **$130**
+{COLS 4}
+, 25%)">
+[IMG https://images.faberlic.com/content-service-prod/0aA574eb1e9-6b53-4730-9463-181062e0f28f9zZ.jpg]
+        **[Champú de miel "Nutrición" para todo tipo de cabello](https://faberlic.com/mx/es/product/01070302-044483)**
+**~~$170~~**{color: rgb(0, 0, 0);}~ **$100**
+[IMG https://images.faberlic.com/content-service-prod/0aA8da91196-131d-4644-83c2-b9020c5abb989zZ.jpg]
+        **[Mascarilla calentadora “Crecimiento del cabello”](https://faberlic.com/mx/es/product/01070302-052424)**
+**~~$460~~**{color: rgb(0, 0, 0);}~ **$190**
+{COLS 4}
+, 25%)">
+[IMG https://images.faberlic.com/content-service-prod/0aA06fac867-263b-4c82-8521-5eb2bb61763d9zZ.jpg]
+        **[Mascarilla-bálsamo "Nutrición y regeneración" para todo tipo de cabello serie L.OVE](https://faberlic.com/mx/es/product/01070302-039245)**
+**~~$260~~**{color: rgb(0, 0, 0);}~ **$125**
+[IMG https://images.faberlic.com/content-service-prod/0aA15ee1bfd-14f3-4bcf-8d69-af360717c18d9zZ.jpg]
+        **[Aceite para el cabello fortalecedor y nutritivo Salon Care](https://faberlic.com/mx/es/product/01070301-069618)**
+**~~$440~~**{color: rgb(0, 0, 0);}~ **$230**
+{COLS 4}
+, 25%)">
+[IMG https://images.faberlic.com/content-service-prod/0aA605a301b-2228-48d1-a398-9a07293433979zZ.jpg]
+        **[Mascarilla capilar Expert Hair Deep Repair](https://faberlic.com/mx/es/product/01070302-085254)**
+**~~$315~~**{color: rgb(0, 0, 0);}~ **$175**

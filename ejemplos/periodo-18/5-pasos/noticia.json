@@ -1,0 +1,24 @@
+{
+ "clave": "pasos",
+ "titulo": "Pasos del Programa de Bienvenida",
+ "categoria": "постоянная новость content-9241 — править её, новую не создавать",
+ "publicacion": {
+  "даты": "не менять — новость постоянная"
+ },
+ "bloques": [
+  {
+   "n": 1,
+   "tipo": "imagen",
+   "archivo": "paso-2.png",
+   "nota": "Заменить картинку шага 2.",
+   "enlace": "",
+   "ancho": "100%"
+  },
+  {
+   "n": 2,
+   "tipo": "texto",
+   "archivo": "bloques/02-texto.html",
+   "nota": "Заменить список набора шага 2 внизу новости."
+  }
+ ]
+}

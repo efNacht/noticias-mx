@@ -1,0 +1,25 @@
+{
+ "periodo": 18, "inicio": "2026-12-07", "fin": "2026-12-27", "siguiente_inicio": "2026-12-28", "siguiente_fin": "2027-01-17",
+ "superprecios": [
+  {"articulo":"12017","precio":65},{"articulo":"1571","precio":535},{"articulo":"12151","precio":190},{"articulo":"1613","precio":100},
+  {"articulo":"14007","precio":120},{"articulo":"2608","precio":110},{"articulo":"41135","precio":40},{"articulo":"5120","precio":100},
+  {"articulo":"5127","precio":100},{"articulo":"12007","precio":240},{"articulo":"12062","precio":90},{"articulo":"12150","precio":70},
+  {"articulo":"3719","precio":245},{"articulo":"50210","precio":50},{"articulo":"1642","precio":90},{"articulo":"5021","precio":95},
+  {"articulo":"12081","precio":170},{"articulo":"910537","precio":545},{"articulo":"30294","precio":120},{"articulo":"12065","precio":245},
+  {"articulo":"50209","precio":50},{"articulo":"56760","precio":120},{"articulo":"6811","precio":195},{"articulo":"12193","precio":185},
+  {"articulo":"41264","precio":95}],
+ "esenciales": [
+  {"fecha":"2026-12-14","emoji":"💆‍♀️","gancho_es":"¡Todo lo que tu cabello necesita para lucir espectacular!",
+   "texto_es":"Descubre productos para el cuidado capilar que ayudan a limpiar, nutrir y fortalecer tu cabello. Desde champús para diferentes necesidades hasta mascarillas reparadoras, aceites nutritivos y tratamientos sin enjuague. ¡Dale a tu cabello el cuidado que se merece y disfruta de un aspecto saludable y lleno de vida! ✨",
+   "productos":[{"articulo":"10310","precio":295},{"articulo":"1770","precio":195},{"articulo":"20010","precio":100},{"articulo":"1998","precio":130},
+    {"articulo":"2920","precio":100},{"articulo":"3380","precio":190},{"articulo":"2732","precio":125},{"articulo":"10340","precio":230},{"articulo":"10349","precio":175}]}],
+ "bienvenida": {"elegir_color": false, "regalos":[{"articulo":"41100","genero":"m"}]},
+ "niveles_aviso_es": "*¡En el 18º periodo, los regalos son ilimitados! Todos los clientes que cumplan con las condiciones de la promoción recibirán su regalo.",
+ "niveles": [
+  {"nivel":1,"desde":2500,"hasta":3999,"regalos":[{"articulo":"41530","genero":"m"}]},
+  {"nivel":2,"desde":4000,"hasta":4999,"regalos":[{"articulo":"12009","genero":"f"}]},
+  {"nivel":3,"desde":5000,"hasta":null,"regalos":[{"articulo":"12064","genero":"f"},{"articulo":"780254","genero":"f"}],
+   "nota_es":"La cantidad de las velas es limitada, en caso de agotar existencias se reemplazaría por otro regalo."}],
+ "pasos": [{"paso":2,"productos":[{"articulo":"12151"},{"articulo":"8029"}]}],
+ "productos_manual": {"780254":{"nombre":"Vela Faberlic","descripcion":""}}
+}

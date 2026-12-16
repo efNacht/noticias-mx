@@ -1,0 +1,101 @@
+{
+ "clave": "esenciales-1",
+ "titulo": "Esenciales de Lunes",
+ "categoria": "как у прошлой новости (сейчас «Все новости»)",
+ "publicacion": {
+  "понедельник": "2026-12-14",
+  "даты в бэкофисе": "как у новости того же по счёту понедельника прошлого периода + 21 день"
+ },
+ "bloques": [
+  {
+   "n": 1,
+   "tipo": "texto",
+   "archivo": "bloques/01-texto.html",
+   "nota": "Правая колонка шапки. Главную картинку «Esenciales de Lunes» взять из прошлой новости (загрузка картинки по номеру новости)."
+  },
+  {
+   "n": 2,
+   "tipo": "texto",
+   "archivo": "bloques/02-texto.html",
+   "nota": "По центру, перед сводной картинкой."
+  },
+  {
+   "n": 3,
+   "tipo": "imagen",
+   "archivo": "lista.png",
+   "nota": "Сводная картинка: все товары, артикул и цена.",
+   "enlace": "",
+   "ancho": "100%"
+  },
+  {
+   "n": 4,
+   "tipo": "columnas",
+   "celdas": [
+    {
+     "articulo": "10310",
+     "imagen": "columnas/10310.jpg",
+     "texto": "columnas/10310.html",
+     "html": "<p class=\"ql-align-center\"><strong style=\"color: rgb(0, 0, 0);\"><a href=\"https://faberlic.com/mx/es/product/01070303-059108\" rel=\"noopener noreferrer\" target=\"_blank\">Champú antiedad con oxígeno Oxy Hair</a></strong></p><p class=\"ql-align-center\"><br></p><p class=\"ql-align-center\"><strong style=\"color: rgb(0, 0, 0);\"><s>$520</s></strong><span style=\"color: rgb(0, 0, 0);\">~ </span><strong class=\"ql-size-large\" style=\"color: rgb(230, 0, 0);\">$295</strong></p>",
+     "url": "https://faberlic.com/mx/es/product/01070303-059108"
+    },
+    {
+     "articulo": "1770",
+     "imagen": "columnas/1770.jpg",
+     "texto": "columnas/1770.html",
+     "html": "<p class=\"ql-align-center\"><strong style=\"color: rgb(0, 0, 0);\"><a href=\"https://faberlic.com/mx/es/product/01070303-052513\" rel=\"noopener noreferrer\" target=\"_blank\">Champú \"Crecimiento del cabello\" Expert Hair</a></strong></p><p class=\"ql-align-center\"><br></p><p class=\"ql-align-center\"><strong style=\"color: rgb(0, 0, 0);\"><s>$330</s></strong><span style=\"color: rgb(0, 0, 0);\">~ </span><strong class=\"ql-size-large\" style=\"color: rgb(230, 0, 0);\">$195</strong></p>",
+     "url": "https://faberlic.com/mx/es/product/01070303-052513"
+    },
+    {
+     "articulo": "20010",
+     "imagen": "columnas/20010.jpg",
+     "texto": "columnas/20010.html",
+     "html": "<p class=\"ql-align-center\"><strong style=\"color: rgb(0, 0, 0);\"><a href=\"https://faberlic.com/mx/es/product/01070301-053435\" rel=\"noopener noreferrer\" target=\"_blank\">Crema capilar en spray 17 en 1 Expert Hair</a></strong></p><p class=\"ql-align-center\"><br></p><p class=\"ql-align-center\"><strong style=\"color: rgb(0, 0, 0);\"><s>$235</s></strong><span style=\"color: rgb(0, 0, 0);\">~ </span><strong class=\"ql-size-large\" style=\"color: rgb(230, 0, 0);\">$100</strong></p>",
+     "url": "https://faberlic.com/mx/es/product/01070301-053435"
+    },
+    {
+     "articulo": "1998",
+     "imagen": "columnas/1998.jpg",
+     "texto": "columnas/1998.html",
+     "html": "<p class=\"ql-align-center\"><strong style=\"color: rgb(0, 0, 0);\"><a href=\"https://faberlic.com/mx/es/product/01070302-044482\" rel=\"noopener noreferrer\" target=\"_blank\">Champú concentrado “+200%” Expert Hair</a></strong></p><p class=\"ql-align-center\"><br></p><p class=\"ql-align-center\"><strong style=\"color: rgb(0, 0, 0);\"><s>$350</s></strong><span style=\"color: rgb(0, 0, 0);\">~ </span><strong class=\"ql-size-large\" style=\"color: rgb(230, 0, 0);\">$130</strong></p>",
+     "url": "https://faberlic.com/mx/es/product/01070302-044482"
+    },
+    {
+     "articulo": "2920",
+     "imagen": "columnas/2920.jpg",
+     "texto": "columnas/2920.html",
+     "html": "<p class=\"ql-align-center\"><strong style=\"color: rgb(0, 0, 0);\"><a href=\"https://faberlic.com/mx/es/product/01070302-044483\" rel=\"noopener noreferrer\" target=\"_blank\">Champú de miel \"Nutrición\" para todo tipo de cabello</a></strong></p><p class=\"ql-align-center\"><br></p><p class=\"ql-align-center\"><strong style=\"color: rgb(0, 0, 0);\"><s>$170</s></strong><span style=\"color: rgb(0, 0, 0);\">~ </span><strong class=\"ql-size-large\" style=\"color: rgb(230, 0, 0);\">$100</strong></p>",
+     "url": "https://faberlic.com/mx/es/product/01070302-044483"
+    },
+    {
+     "articulo": "3380",
+     "imagen": "columnas/3380.jpg",
+     "texto": "columnas/3380.html",
+     "html": "<p class=\"ql-align-center\"><strong style=\"color: rgb(0, 0, 0);\"><a href=\"https://faberlic.com/mx/es/product/01070302-052424\" rel=\"noopener noreferrer\" target=\"_blank\">Mascarilla calentadora “Crecimiento del cabello”</a></strong></p><p class=\"ql-align-center\"><br></p><p class=\"ql-align-center\"><strong style=\"color: rgb(0, 0, 0);\"><s>$460</s></strong><span style=\"color: rgb(0, 0, 0);\">~ </span><strong class=\"ql-size-large\" style=\"color: rgb(230, 0, 0);\">$190</strong></p>",
+     "url": "https://faberlic.com/mx/es/product/01070302-052424"
+    },
+    {
+     "articulo": "2732",
+     "imagen": "columnas/2732.jpg",
+     "texto": "columnas/2732.html",
+     "html": "<p class=\"ql-align-center\"><strong style=\"color: rgb(0, 0, 0);\"><a href=\"https://faberlic.com/mx/es/product/01070302-039245\" rel=\"noopener noreferrer\" target=\"_blank\">Mascarilla-bálsamo \"Nutrición y regeneración\" para todo tipo de cabello serie L.OVE</a></strong></p><p class=\"ql-align-center\"><br></p><p class=\"ql-align-center\"><strong style=\"color: rgb(0, 0, 0);\"><s>$260</s></strong><span style=\"color: rgb(0, 0, 0);\">~ </span><strong class=\"ql-size-large\" style=\"color: rgb(230, 0, 0);\">$125</strong></p>",
+     "url": "https://faberlic.com/mx/es/product/01070302-039245"
+    },
+    {
+     "articulo": "10340",
+     "imagen": "columnas/10340.jpg",
+     "texto": "columnas/10340.html",
+     "html": "<p class=\"ql-align-center\"><strong style=\"color: rgb(0, 0, 0);\"><a href=\"https://faberlic.com/mx/es/product/01070301-069618\" rel=\"noopener noreferrer\" target=\"_blank\">Aceite para el cabello fortalecedor y nutritivo Salon Care</a></strong></p><p class=\"ql-align-center\"><br></p><p class=\"ql-align-center\"><strong style=\"color: rgb(0, 0, 0);\"><s>$440</s></strong><span style=\"color: rgb(0, 0, 0);\">~ </span><strong class=\"ql-size-large\" style=\"color: rgb(230, 0, 0);\">$230</strong></p>",
+     "url": "https://faberlic.com/mx/es/product/01070301-069618"
+    },
+    {
+     "articulo": "10349",
+     "imagen": "columnas/10349.jpg",
+     "texto": "columnas/10349.html",
+     "html": "<p class=\"ql-align-center\"><strong style=\"color: rgb(0, 0, 0);\"><a href=\"https://faberlic.com/mx/es/product/01070302-085254\" rel=\"noopener noreferrer\" target=\"_blank\">Mascarilla capilar Expert Hair Deep Repair</a></strong></p><p class=\"ql-align-center\"><br></p><p class=\"ql-align-center\"><strong style=\"color: rgb(0, 0, 0);\"><s>$315</s></strong><span style=\"color: rgb(0, 0, 0);\">~ </span><strong class=\"ql-size-large\" style=\"color: rgb(230, 0, 0);\">$175</strong></p>",
+     "url": "https://faberlic.com/mx/es/product/01070302-085254"
+    }
+   ],
+   "nota": "Название — ссылка на товар; старая цена зачёркнута, новая — крупно и красным."
+  }
+ ]
+}

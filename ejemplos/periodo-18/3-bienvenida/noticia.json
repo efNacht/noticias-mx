@@ -1,0 +1,40 @@
+{
+ "clave": "bienvenida",
+ "titulo": "¡Programa de Bienvenida para Nuevos Miembros!",
+ "categoria": "«Новости каталога»",
+ "publicacion": {
+  "регистрация (Мехико)": "2026-12-07 15:01 — 2026-12-27 14:59",
+  "подарок выдаётся": "2026-12-28 — 2027-01-17",
+  "даты в бэкофисе": "как у новости прошлого периода + 21 день"
+ },
+ "bloques": [
+  {
+   "n": 1,
+   "tipo": "imagen",
+   "archivo": "bienvenida-1.png",
+   "nota": "Главная картинка (левая колонка шапки).",
+   "enlace": "",
+   "ancho": "100%"
+  },
+  {
+   "n": 2,
+   "tipo": "texto",
+   "archivo": "bloques/02-texto.html",
+   "nota": "Правая колонка шапки, под заголовком."
+  },
+  {
+   "n": 3,
+   "tipo": "imagen",
+   "archivo": "bienvenida-2.png",
+   "nota": "Карточка подарка с описанием с сайта.",
+   "enlace": "https://faberlic.com/mx/es/product/01020201-020301",
+   "ancho": "100%"
+  },
+  {
+   "n": 4,
+   "tipo": "texto",
+   "archivo": "bloques/04-texto.html",
+   "nota": "Условия. Последний абзац зависит от того, выбирает ли покупатель оттенок (elegir_color в плане)."
+  }
+ ]
+}
