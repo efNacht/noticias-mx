@@ -114,6 +114,60 @@ def find_by_articles(articles: list[str]) -> dict[str, dict]:
     return out
 
 
+GATE = "https://faberlic-mcp.vercel.app/mexico/mcp"   # гейт каталога Мексики, открытый
+
+
+def _gate(tool: str, args: dict) -> dict:
+    """Вызов инструмента гейта. Возвращает result целиком; при любой ошибке — пустой словарь."""
+    body = json.dumps({"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": {"name": tool, "arguments": args}})
+    exe = shutil.which("curl") or shutil.which("curl.exe")
+    try:
+        if exe:
+            r = subprocess.run([exe, "-sS", "-m", "45", "-X", "POST", GATE, "-H", "content-type: application/json",
+                                "-H", "accept: application/json, text/event-stream", "-d", body], capture_output=True)
+            raw = r.stdout.decode("utf-8", "replace")
+        else:
+            req = urllib.request.Request(GATE, data=body.encode("utf-8"), headers={
+                "content-type": "application/json", "accept": "application/json, text/event-stream", "User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=45) as resp:
+                raw = resp.read().decode("utf-8", "replace")
+        m = re.search(r"^data: (.*)$", raw, flags=re.M)
+        return (json.loads(m.group(1) if m else raw).get("result")) or {}
+    except Exception:
+        return {}
+
+
+def gate_product(article: str) -> dict | None:
+    """Товар через гейт — когда поиск сайта его не нашёл. Имя и описание на испанском, фото — те же, что на сайте."""
+    article = str(article).strip()
+    txt = "".join(c.get("text", "") for c in _gate("faberlic_find_by_articles", {"articles": [article]}).get("content", []))
+    m = re.search(r"Артикул: " + re.escape(article) + r"\).*?get_product_details: `([^`]+)`", txt, flags=re.S)
+    if not m:
+        return None
+    code = m.group(1)
+    try:                                              # карточка сайта по коду часто есть, даже если поиск промолчал
+        return product(article, {"code": code, "article": article})
+    except Exception:
+        pass
+    det = "".join(c.get("text", "") for c in _gate("faberlic_get_product_details", {"product_code": code}).get("content", []))
+    if not det:
+        return None
+    def num(label: str):
+        mm = re.search(label + r":\*\* ([\d.,]+)", det)
+        return float(mm.group(1).replace(",", "")) if mm else None
+    desc = re.search(r"## Описание\n(.*?)(?:\n## |\Z)", det, flags=re.S)
+    fotos = re.findall(r"https://images\.faberlic\.com/[^\"\s)\\]+/product/[^\"\s)\\]+",
+                       json.dumps(_gate("faberlic_show_products", {"codes": [code]}), ensure_ascii=False))
+    fotos = list(dict.fromkeys(u.replace("profile=w1296", "profile=w3168") for u in fotos))
+    return {
+        "articulo": article, "codigo": code, "nombre": (re.search(r"^# (.+)$", det, flags=re.M) or [None, ""])[1].strip(),
+        "url": PRODUCT_URL.format(code=code), "precio": num("Текущая цена"), "precio_catalogo": num("Каталожная цена"),
+        "precio_base": num("Оригинальная цена"), "en_stock": "В наличии" in det, "en_venta": True,
+        "foto": fotos[0] if fotos else None, "fotos": fotos,
+        "descripcion": re.sub(r"^- ", "• ", desc.group(1).strip(), flags=re.M) if desc else "", "modo_de_uso": "", "fuente": "gate",
+    }
+
+
 def product_details(code: str) -> dict:
     d = _get(f"{API}/products/{code}?{_q(nextPeriodPriceEnabled='false')}")
     return d.get("data", d)
@@ -174,11 +228,10 @@ def products(articles: list[str], with_desc: bool = True, use_cache: bool = True
     if need:
         short = find_by_articles(need)
         for a in need:
-            if a in short:
-                p = product(a, short[a], with_desc)
-                if p:
-                    p["_dia"] = today
-                    cache[a] = p
+            p = product(a, short[a], with_desc) if a in short else gate_product(a)   # сайт не нашёл — спрашиваем гейт
+            if p:
+                p["_dia"] = today
+                cache[a] = p
         cache_file.write_text(json.dumps(cache, ensure_ascii=False, indent=1), "utf-8")
     found = {a: cache[a] for a in arts if a in cache and cache[a].get("_dia") == today}
     missing = [a for a in arts if a not in found]

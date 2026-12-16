@@ -1,5 +1,6 @@
 """Сборка регулярных новостей Мексики из плана периода.
 
+    python3 scripts/noticias.py estado                    где мы: настройка, текущий и следующий период, что собрано
     python3 scripts/noticias.py fechas 1 2027             даты периода и понедельников (из календаря)
     python3 scripts/noticias.py fechas 1 2026-12-28       то же от даты начала, если периода нет в календаре
     python3 scripts/noticias.py plantilla 1 2027          пустой trabajo/periodo-01/plan.json
@@ -483,7 +484,37 @@ PLANTILLA = {
 }
 
 
+def estado() -> dict:
+    """Где мы сейчас: настроен ли помощник, какой период идёт и какой следующий, что уже собрано."""
+    hoy = dt.date.today()
+    cal = calendario()
+    actual = next((p for p in cal if p["inicio"] <= hoy.isoformat() <= p["fin"]), None)
+    prox = next((p for p in cal if p["inicio"] > hoy.isoformat()), None)
+    listo = ROOT / "trabajo" / ".configurado"
+    trabajos = []
+    for c in sorted((ROOT / "trabajo").glob("periodo-*")):
+        entrada = [x.name for x in (c / "entrada").glob("*")] if (c / "entrada").exists() else []
+        trabajos.append({"carpeta": c.name, "документов во входе": len(entrada), "план заполнен": (c / "plan.json").exists(),
+                         "новости собраны": (c / "vista.html").exists(),
+                         "заведено в бэкофис": (c / "publicado.md").exists()})
+    paso = ("первый запуск: docs/primer-arranque.md" if not listo.exists() else
+            "попросить документы планирования на следующий период" if prox and not any(
+                t["carpeta"] == f"periodo-{prox['periodo']:02d}" for t in trabajos) else "продолжить начатый период")
+    return {"сегодня": hoy.isoformat(), "версия": (ROOT / "VERSION").read_text("utf-8").strip(),
+            "первый запуск пройден": listo.exists(), "идёт период": actual, "следующий период": prox,
+            "дней до следующего": (d(prox["inicio"]) - hoy).days if prox else None,
+            "периоды в работе": trabajos, "что предложить": paso}
+
+
 def main(argv: list[str]) -> int:
+    if len(argv) >= 2 and argv[1] == "estado":
+        print(json.dumps(estado(), ensure_ascii=False, indent=1))
+        return 0
+    if len(argv) >= 2 and argv[1] == "configurado":
+        (ROOT / "trabajo").mkdir(exist_ok=True)
+        (ROOT / "trabajo" / ".configurado").write_text(dt.date.today().isoformat(), "utf-8")
+        print("Первый запуск отмечен как пройденный.")
+        return 0
     def resolver(args: list[str]) -> tuple[int, dict] | None:
         """N [ГОД] — из календаря; N ГГГГ-ММ-ДД — от даты начала."""
         n = int(args[0])
